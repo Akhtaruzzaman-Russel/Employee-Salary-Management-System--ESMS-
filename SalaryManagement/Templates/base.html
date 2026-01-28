@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Salary Management System</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>ESMS</h2>
+    <div>
+        <a href="{% url 'employee_list' %}">Employees</a>
+        <a href="{% url 'attendance_list' %}">Attendance</a>
+        <a href="{% url 'leave_list' %}">Leave</a>
+        <a href="{% url 'salary_list' %}">Salary</a>
+        <a href="/logout/">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>
